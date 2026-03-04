@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Country API Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Country Explorer</h1>
+
+    <div class="filters">
+        <input type="text" id="country" placeholder="Country">
+        <input type="text" id="region" placeholder="Region">
+        <input type="number" id="population" placeholder="Min Population">
+        <button onclick="fetchCountries()">Search</button>
+    </div>
+
+    <div id="results"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
